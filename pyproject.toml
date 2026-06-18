@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uritransport"
+version = "0.1.0"
+description = "URI transport adapters: HTTP/MQTT/SSH/WebSocket/NATS/Serial/USB delegation."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+authors = [{name = "Tom Sapletta", email = "tom@sapletta.com"}]
+dependencies = []
+
+[project.optional-dependencies]
+mqtt = ["paho-mqtt>=1.6"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["uri_transport*"]
